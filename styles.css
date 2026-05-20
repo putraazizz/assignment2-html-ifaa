@@ -1,0 +1,339 @@
+/* RESET */
+body{
+    margin:0;
+    background-image: url("tulips.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  
+}
+
+header{
+    background:rgb(165, 14, 55);
+    width:100%;
+    text-align: center;
+    padding: 30px;
+    color:rgb(255, 255, 255);
+    
+}
+
+
+h1{
+    text-align: center;
+    text-shadow: whitesmoke;
+}
+
+h2{
+    text-align: center;;
+}
+
+
+nav {
+    padding: 15px;
+    background-color: rgb(255, 119, 165);
+    width: 100%;
+    text-align: center;
+    box-sizing: border-box;
+    margin: 0; 
+}
+
+nav a {
+    color: rgb(253, 249, 251);
+    margin: 15px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #6c08c97d;
+}
+
+
+/* FOOTER */
+footer {
+    background: rgb(165, 14, 55);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    width: 100% ;
+    box-sizing: border-box;
+    margin: 0;
+}
+
+footer a {
+    color: lightblue;
+    text-decoration: none;
+}
+
+img {
+ 
+   border: 2px solid #ffffff20;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  border-style: double;
+}
+
+.gallery-container{
+    display:grid;
+    grid-template-columns: repeat(2, auto);
+    justify-content:center;
+    gap:30px;
+    width: 100%;
+}
+
+.gallery-box{
+    width:300px;
+    padding:20px;
+    border:2px solid pink;
+    border-radius:15px;
+    text-align:center;
+    background-color:#f78eb1;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+
+}
+
+.gallery-box img{
+    width:200px;
+    height:auto;
+    border-radius:10px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    cursor: pointer;
+    
+}
+
+.gallery-box img:hover {
+    transform: translateY(-8px) scale(1.05); 
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.2); 
+}
+
+
+.education-container{
+    display:grid;
+    justify-content:center;
+    gap:30px;
+    width: 100%;
+}
+
+.education-box{
+    width:500px;
+    padding:20px;
+    border:2px solid pink;
+    border-radius:15px;
+    text-align:center;
+    background-color:#8b606e;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+
+}
+
+.education-box img{
+    width:300px;
+    height:auto;
+    border-radius:10px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.education-box img:hover {
+    transform: translateY(-8px) scale(1.05); 
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.2); 
+}
+
+.biodata-container{
+    display:grid;
+    justify-content:center;
+    gap:30px;
+    width: 100%;
+}
+
+.biodata-box{
+    width:500px;
+    padding:20px;
+    border:2px solid pink;
+    border-radius:15px;
+    text-align:center;
+    background-color:#8b606e;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+
+}
+
+.biodata-box img{
+    width:200px;
+    height:auto;
+    border-radius:10px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.biodata-box img:hover {
+    transform: translateY(-8px) scale(1.05); 
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.2); 
+}
+
+.hobby-container{
+    display:grid;
+    justify-content:center;
+    gap:30px;
+    width: 100%;
+}
+
+.hobby-box{
+    width:500px;
+    padding:20px;
+    border:2px solid pink;
+    border-radius:15px;
+    text-align:center;
+    background-color:#8b606e;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+}
+
+.hobby-box img{
+    width:200px;
+    height:auto;
+    border-radius:10px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.hobby-box img:hover {
+    transform: translateY(-8px) scale(1.05); 
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.2); 
+}
+
+.family-container{
+    display:grid;
+    justify-content:center;
+    gap:30px;
+    width: 100%;
+}
+
+.family-box{
+    width:500px;
+    padding:20px;
+    border:2px solid pink;
+    border-radius:15px;
+    text-align:center;
+    background-color:#8b606e;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+}
+
+.family-box img{
+    width:200px;
+    height:auto;
+    border-radius:10px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.family-box img:hover {
+    transform: translateY(-8px) scale(1.05); 
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.2); 
+}
+
+.index-container{
+    display:grid;
+    justify-content:center;
+    gap:30px;
+    width: 100%;
+}
+
+.index-box{
+    width:500px;
+    padding:20px;
+    border:2px solid pink;
+    border-radius:15px;
+    text-align:center;
+    background-color:#8b606e;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+}
+
+.index-box img{
+    width:200px;
+    height:auto;
+    border-radius:10px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.index-box img:hover {
+    transform: translateY(-8px) scale(1.05); 
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.2); 
+}
+
+
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    gap: 70px;
+    padding: 20px;
+    justify-content: center;
+}
+
+.box img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    background-color: pink;
+    background-size: cover;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(20px);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.box img:hover {
+    transform: translateY(-8px) scale(1.05); 
+    box-shadow: 0px 8px 20px rgba(255, 192, 203, 0.4); 
+}
+
+.experience-container{
+    display:grid;
+    justify-content:center;
+    gap:30px;
+    width: 100%;
+}
+
+.experience-box{
+    width:500px;
+    padding:20px;
+    border:2px solid pink;
+    border-radius:15px;
+    text-align:center;
+    background-color:#8b606e;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+}
+
+.experience-box img{
+    width:300px;
+    height:auto;
+    border-radius:10px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.experience-box img:hover {
+    transform: translateY(-8px) scale(1.05); 
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.2); 
+}
+
+.title-box{
+    width: 300px;
+    height: auto;
+    margin: auto;
+    padding: 20px;
+    background-color: pink;
+    border-radius: 20px;
+    text-align: center;
+    margin-bottom: 20px;
+    border-color: antiquewhite;
+    border: 2px solid rgba(255, 255, 255, 0.456);
+       box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.2); 
+}
